@@ -3,13 +3,10 @@ Arithmetic Tic-Tac-Toe is a mathematical strategy game that extends the traditio
 
 # ✨ Features :
 * Two gameplay modes:
-
   * Player vs Player
   * Player vs Computer
 * Object-Oriented Programming (OOP) based design
-* Mathematical winning-line evaluation system
-* Arithmetic-based game mechanics
-* Interactive command-line interface
+* Arithmetic Progession Mathematical mechanism based game winning - line evaluation system
 * Strategic gameplay focused on numerical reasoning
 * Custom winning condition generation using derived equations.
 - Scalable game design supporting different board sizes and rule variations.
