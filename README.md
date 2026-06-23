@@ -65,7 +65,7 @@ g++ main.cpp -o arithmetic_ttt
 
 
 # 👨‍💻 Author :
-Suraj Rai
+Suraj Rai, 
 Intelligence Computing (Dong-Eui University, Korea)
 
 # 📜 License :
