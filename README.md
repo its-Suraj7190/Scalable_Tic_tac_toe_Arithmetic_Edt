@@ -46,30 +46,24 @@ Arithmetic_Tic_Tac_Toe/
 * Mathematical Algorithms
 * Command Line Interface (CLI)
 
-## Compilation & Execution Process
+# ⚙️ Compilation & Execution Process :
 
 ```bash
 g++ main.cpp -o arithmetic_ttt
 ./arithmetic_ttt
 ```
 
-
 # 🎯 Applications :
 * Educational mathematics games
-* Algorithm visualization
 * Strategic decision-making practice
-* OOP learning and demonstration
 * Mathematical game research
 * Recreational problem solving
 
+
 # 🚀 Future Improvements :
 * Graphical User Interface (GUI)
-* Difficulty levels for computer opponents
 * Game statistics and analytics
 * Multiplayer support
-* Advanced AI strategies
-* Save and load game functionality
-* Cross-platform support
 * Enhanced arithmetic rule variations
 
 
