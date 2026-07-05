@@ -31,6 +31,7 @@ Arithmetic_Tic_Tac_Toe/
 ├── src/
 ├── include/
 ├── docs/
+├── gitignore
 ├── README.md
 └── LICENSE
 ```
