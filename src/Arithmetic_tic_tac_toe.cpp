@@ -5,7 +5,6 @@
   1) GamePlay mode :
      i) Human vs Human
     ii) Human vs Computer.
- 2) No Tie - Breaker as earlier....
 */
 
 #include <iostream>
