@@ -6,15 +6,31 @@ CXXFLAGS = -std=c++17 -Wall -Iincludes
 
 # Source files
 SRC = src/main.cpp \
-      src/board.cpp \
       src/Input.cpp \
-      src/Tic_tac_toe.cpp
+		src/Cell.cpp\
+		src/Winning_lines\
+      src/Board.cpp \
+		src/Player.cpp \
+		src/Game_Analyzer.cpp\
+		src/Computer.cpp\
+		src/Utils.cpp\
+      src/Arithmetic_tic_tac_toe.cpp
 
 # Object files
-OBJ = main.o board.o Input.o Tic_tac_toe.o
+OBJ = \
+    main.o \
+    Input.o \
+    Cell.o \
+    Board.o \
+    Player.o \
+    Winning_lines.o \
+    GameAnalyzer.o \
+    Computer.o \
+    Utlis.o \
+    Arithmetic_tic_tac_toe.o
 
 # Executable
-TARGET = Tic_tac_toe.exe
+TARGET = Arithmetic_tic_tac_toe.exe
 
 # Default target
 all: $(TARGET)
