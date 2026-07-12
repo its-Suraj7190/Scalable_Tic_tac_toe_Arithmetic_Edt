@@ -32,3 +32,11 @@ vector<int> Player::getMoves() const{
 void Player::clearMoves(){
     moves.clear();
 }
+
+bool Player::hasMove(int value) const{
+    for(int move : moves){
+        if(move == value)
+            return true;
+    }
+    return false;
+}

@@ -21,6 +21,7 @@ public:
     char getSymbol() const;
     void addMove(int move);
     vector<int> getMoves() const;
+    bool hasMove(int value) const;  
     void clearMoves();
 };
 
