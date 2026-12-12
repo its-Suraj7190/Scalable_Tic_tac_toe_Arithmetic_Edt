@@ -27,10 +27,10 @@ Arithmetic Tic-Tac-Toe is a mathematical strategy game that extends the traditio
 # 📂 Project Structure :
 
 ```text
-Arithmetic_Tic_Tac_Toe/
-├── src/
-├── includes/
+Arithmetic_Tic_Tac_Toe
 ├── docs/
+├── includes/
+├── src/
 ├── gitignore
 ├── README.md
 └── LICENSE
