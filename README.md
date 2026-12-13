@@ -28,9 +28,9 @@ Arithmetic Tic-Tac-Toe is a mathematical strategy game that extends the traditio
 
 ```text
 Arithmetic_Tic_Tac_Toe
-├── docs/
-├── includes/
-├── src/
+├── docs
+├── includes
+├── src
 ├── gitignore
 ├── README.md
 └── LICENSE
@@ -47,8 +47,8 @@ Arithmetic_Tic_Tac_Toe
 # ⚙️ Compilation & Execution Process :
 
 ```bash
-g++ main.cpp -o arithmetic_ttt
-./arithmetic_ttt
+g++ main.cpp -o art_tictac
+./art_tictac
 ```
 
 # 🎯 Applications :
